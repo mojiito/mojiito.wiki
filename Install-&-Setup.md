@@ -67,4 +67,4 @@ Now your are ready to create the first controller
 
 
   
-[&rarr; Next: Controller](https://github.com/thomaspink/mojito.js/wiki/Controller)
+[&rarr; Next: Controller](https://github.com/thomaspink/mojito.js/wiki/Create-a-Controller)
