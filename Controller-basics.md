@@ -18,6 +18,7 @@ export default class NavigationController extends Mojito.Controller {
 }
 ```
 You should use the constructor function to do some initializing stuff, create/set variables, ...
+Don't forget to call `super(...args)` with its args to make sure the inheritance will work fine!
 
 #### Variables
 In classes you don't have to declare variables, just set it. You can set it like `this.foo = 1` but we recommend you to use the build in Getter & Setter functions so you can benefit from a lot of features like Observers, Computed Properties, Class Bindings and bullet proof get&set.
@@ -26,6 +27,8 @@ You can also see the new way in ES6 to define locale variables. No `var` keyword
 With `const` you define constants which never change in its lifecycle, `let` is the new `var` and defines a normal variable (can be changed).
 
 Reminder: To store variables in your controller and get it use `this.set` and `this.get`!
+
+`...args` is called 'Rest' and is also a new feature in ES6. it makes the arguments array obsolete. ([See Rest](https://babeljs.io/docs/learn-es2015/#default-rest-spread)).
 
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
