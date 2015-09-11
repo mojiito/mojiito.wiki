@@ -50,5 +50,13 @@ export default class NavigationController extends Mojito.Controller {
 #### Parameters
 
 #### Methods
-
+To create methods just add `myMethod() {}` to your controller:
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  constructor(...args) {
+    super(...args);
+    // some other code
+  }
+}
+```
 #### $
