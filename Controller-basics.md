@@ -50,12 +50,25 @@ export default class NavigationController extends Mojito.Controller {
 #### Parameters
 
 #### Methods
-To create methods just add `myMethod() {}` to your controller:
+To create methods just add `myMethod() {}` to your controller. You can call every method (except the constructor) by typing `this.myMethod()` like in basic JavaScript. Just add parameters to your methods if you want so. See the example below: 
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
   constructor(...args) {
     super(...args);
-    // some other code
+
+    this.set('foo', 1);
+    this.set('bar', 2);
+
+    this.method1();
+  }
+
+  method1() {
+    console.log(this.get('foo')); // 1
+    this.method2("hello"); // call method 2
+  }
+
+  method2(str) {
+    console.log(str + ' ' +this.get('bar')); // hello 2
   }
 }
 ```
