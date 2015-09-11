@@ -5,3 +5,13 @@ Mojito is completely written in [ES6](https://babeljs.io/docs/learn-es2015/) (EC
 Mojito is available as a [bower](http://bower.io/) component. Bower is a package manager mainly used for web projects and can be installed via npm: `npm install -g bower`
 
 When bower is ready on your computer you can install mojito with the command: `bower install --save-dev mojito`
+
+## Setup Mojito
+
+There are may ways you can setup you mojito, but we suggest the following two:
+
+### Using Netural Generator
+
+The Netural Generator has Mojito built in. Just answer the question if you want to use Mojito with yes ;)
+
+### Your own
