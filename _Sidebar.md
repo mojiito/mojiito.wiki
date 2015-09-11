@@ -4,6 +4,3 @@
   * [Create a Controller](https://github.com/thomaspink/mojito.js/wiki/Create-a-Controller)
   * [Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics)
   * [Controller inheritance](https://github.com/thomaspink/mojito.js/wiki/Controller-inheritance)
-* [Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter)
-* [Observer](https://github.com/thomaspink/mojito.js/wiki/Observer)
-* [Computed Properties](https://github.com/thomaspink/mojito.js/wiki/Computed-properties)
