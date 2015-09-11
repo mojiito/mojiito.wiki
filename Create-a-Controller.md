@@ -38,3 +38,17 @@ Mojito.registerController('NavigationController', NavigationController);
 ```
 The first line imports your controller you have just written and exported. The second one registers a new Controller in Mojito, so the framework knows about it and can do the magic ;).  
 `Mojito.registerController` takes two arguments - the first one is the name of the controller, the second on is the Class object.
+
+#### Apply the controller to your HTML
+Every Mojito Controller is bound to one ore more HTML Elements. To do so, open your HTML and add the following data attribute to your DOM Elements:
+```HTML
+<nav data-mojito-controller="NavigationController">
+  <ul>
+    <li><a href="#">Link1</a></li>
+    <li><a href="#">Link2</a></li>
+    <li><a href="#">Link3</a></li>
+    <li><a href="#">Link4</a></li>
+  </ul>
+</nav>
+```
+Mojito checks your dom and creates a new controller instance for every appearance in your HTML. Your Controller is now created and attached to this DOM Element. You can also use the shorthand syntax (`data-controller`) by setting the `Mojito.ENV.HTMLDATA_SHORTHAND` to `true` in your mojitoSetup file (see [Install & Setup](https://github.com/thomaspink/mojito.js/wiki/Install-&-Setup))
