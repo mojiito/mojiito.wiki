@@ -65,6 +65,7 @@ Mojito.ENV.HTMLDATA_SHORTHAND = true;
 
 Now your are ready to create the first controller
 
+***
 
-  
 [&rarr; Next: Controller](https://github.com/thomaspink/mojito.js/wiki/Create-a-Controller)
+[&larr; Previous: Home](https://github.com/thomaspink/mojito.js/wiki/)
