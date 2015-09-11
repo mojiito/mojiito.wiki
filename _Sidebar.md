@@ -1,5 +1,5 @@
 * [Home](https://github.com/thomaspink/mojito.js/wiki)
-* [Installment & Setup](https://github.com/thomaspink/mojito.js/wiki/Installment-&-Setup)
+* [Install & Setup](https://github.com/thomaspink/mojito.js/wiki/Installment-&-Setup)
 * [Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter)
 * [Observer](https://github.com/thomaspink/mojito.js/wiki/Observer)
 * [Computed Properties](https://github.com/thomaspink/mojito.js/wiki/Computed-properties)
