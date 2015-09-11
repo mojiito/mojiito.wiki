@@ -60,5 +60,8 @@ Mojito.ENV.HTMLDATA_SHORTHAND = true;
 
 ```
 
-Now your are ready to create the first controller:   
-[&rarr; Controller](https://github.com/thomaspink/mojito.js/wiki/Controller)
+Now your are ready to create the first controller
+
+
+  
+[&rarr; Next: Controller](https://github.com/thomaspink/mojito.js/wiki/Controller)
