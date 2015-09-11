@@ -1,3 +1,7 @@
 Mojito is completely written in [ES6](https://babeljs.io/docs/learn-es2015/) (ECMAScript 6) which is the newest newest version of the ECMAScript standard. We suggest you to also use ES6. To make sure this new peace of technology runs on every browser we use a ES6 to ES5 compiler called [Babel](https://babeljs.io/).
 
 ## Install Mojito
+
+Mojito is available as a [bower](http://bower.io/) component. Bower is a package manager mainly used for web projects and can be installed via npm: `npm install -g bower`
+
+When bower is ready on your computer you can install mojito with the command: `bower install --save-dev mojito`
