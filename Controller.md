@@ -1,1 +1,1 @@
-Controller
+Mojito Controller are the central part in your Mojito application. A controller is a [JavaScript Class](https://babeljs.io/docs/learn-es2015/#classes) which has the Display- and Businesslogic for a specific part in your Website/Dom. A controller should be bound to and is responsible for one ore multible HTML Elements.
