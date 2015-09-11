@@ -20,6 +20,8 @@ After you have installed Mojito, create the following in you scripts folder:
 * a file called mojitoSetup.js
 * a folder called controllers where all your Mojito Controller are in.
 
+To build your ES6 application have a look at mojitos gulp build using babel and [browserify](http://browserify.org/)
+
 Now import mojitoSetup in your regular JavaScript file (eg. main.js)   
 ```JavaScript
 import mojitoSetup from './mojitoSetup';
