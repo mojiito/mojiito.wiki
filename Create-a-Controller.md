@@ -52,3 +52,9 @@ Every Mojito Controller is bound to one ore more HTML Elements. To do so, open y
 </nav>
 ```
 Mojito checks your dom and creates a new controller instance for every appearance in your HTML. Your Controller is now created and attached to this DOM Element. You can also use the shorthand syntax (`data-controller`) by setting the `Mojito.ENV.HTMLDATA_SHORTHAND` to `true` in your mojitoSetup file (see [Install & Setup](https://github.com/thomaspink/mojito.js/wiki/Install-&-Setup))
+
+
+***
+
+[&rarr; Next: Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics)  
+[&larr; Previous: Install & Setup](https://github.com/thomaspink/mojito.js/wiki/Install-&-Setup)
