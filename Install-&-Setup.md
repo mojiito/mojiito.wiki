@@ -15,3 +15,15 @@ There are may ways you can setup you mojito, but we suggest the following two:
 The Netural Generator has Mojito built in. Just answer the question if you want to use Mojito with yes ;)
 
 #### Custom Setup
+
+After you have installed Mojito, create the following in you scripts folder:
+* a file called mojitoSetup.js
+* a folder called controllers where all your Mojito Controller are in.
+
+Now import mojitoSetup in your regular JavaScript file (eg. main.js)
+
+| scripts
+| -- main.js
+| -- mojitoSetup.js
+| -- | controller
+| -- | -- YourFirstController.js
