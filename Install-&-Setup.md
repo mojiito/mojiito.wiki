@@ -22,8 +22,19 @@ After you have installed Mojito, create the following in you scripts folder:
 
 Now import mojitoSetup in your regular JavaScript file (eg. main.js)
 
-| scripts
-| -- main.js
-| -- mojitoSetup.js
-| -- | controller
-| -- | -- YourFirstController.js
+| scripts  
+| -- main.js  
+| -- mojitoSetup.js  
+| -- controllers  
+| -- -- YourFirstController.js  
+
+In your mojitoSetup.js you need the following code:  
+First, import Mojito like that. Eventually you have to adjust the path to your mojito installation  
+```JavaScript
+import Mojito from '../../bower_components/mojito/lib/main';
+```
+
+After that you are able to configure some Mojito options. To use shorthand syntax in your HTML for example.   
+```JavaScript
+Mojito.ENV.HTMLDATA_SHORTHAND = true;
+```
