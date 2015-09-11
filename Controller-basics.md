@@ -26,7 +26,7 @@ In classes you don't have to declare variables, just set it. You can set it like
 You can also see the new way in ES6 to define locale variables. No `var` keyword, instead you should use `let` and `const` ([Read more](https://babeljs.io/docs/learn-es2015/#let-const))
 With `const` you define constants which never change in its lifecycle, `let` is the new `var` and defines a normal variable (can be changed).
 
-Reminder: To store variables in your controller and get it use `this.set` and `this.get`!
+**Reminder**: To store variables in your controller and get it use `this.set` and `this.get`! To get the most out of it and for all the benefits of using it this way, see the [Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter) chapter!
 
 `...args` is called 'Rest' and is also a new feature in ES6. it makes the arguments array obsolete. ([See Rest](https://babeljs.io/docs/learn-es2015/#default-rest-spread)).
 
