@@ -24,12 +24,13 @@ Now import mojitoSetup in your regular JavaScript file (eg. main.js)
 ```JavaScript
 import mojitoSetup from './mojitoSetup';
 ```
-
+```
 | scripts  
 | -- main.js  
 | -- mojitoSetup.js  
 | -- controllers  
 | -- -- YourFirstController.js  
+```
 
 In your mojitoSetup.js you need the following code:  
 First, import Mojito like that. Eventually you have to adjust the path to your mojito installation  
