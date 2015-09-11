@@ -7,9 +7,45 @@ export default class NavigationController extends Mojito.Controller {
 ```
 
 #### Constructor
+The contructor is a function which gets called immediately after the controller has been created. Insert a constructor function like that:
 
-#### Methods
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  constructor(...args) {
+    super(...args);
+    // some other code
+  }
+}
+```
+You should use the constructor function to do some initializing stuff, create/set variables, ...
 
 #### Variables
+In classes you don't have to declare variables, just set it. You can set it like `this.foo = 1` but we recommend you to use the build in Getter & Setter functions so you can benefit from a lot of features like Observers, Computed Properties, Class Bindings and bullet proof get&set.
+
+You can also see the new way in ES6 to define locale variables. No `var` keyword, instead you should use `let` and `const` ([Read more](https://babeljs.io/docs/learn-es2015/#let-const))
+With `const` you define constants which never change in its lifecycle, `let` is the new `var` and defines a normal variable (can be changed).
+
+Reminder: To store variables in your controller and get it use `this.set` and `this.get`!
+
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  constructor(...args) {
+    super(...args);
+
+    const hello = 'hello';
+    let name = 'julian';
+
+    this.set('foo', 1);
+    this.set('bar', 2);
+    this.set('foobar', this.get('foo') + this.get('bar')); // foobar = 3
+
+    name = hello + ' '+ name + this.get('foobar');
+    this.set('name', name); // hello julian3
+  }
+}
+```
+#### Parameters
+
+#### Methods
 
 #### $
