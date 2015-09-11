@@ -10,8 +10,8 @@ When bower is ready on your computer you can install mojito with the command: `b
 
 There are may ways you can setup you mojito, but we suggest the following two:
 
-### Using Netural Generator
+#### Using Netural Generator
 
 The Netural Generator has Mojito built in. Just answer the question if you want to use Mojito with yes ;)
 
-### Your own
+#### Custom Setup
