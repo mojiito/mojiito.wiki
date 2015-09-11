@@ -23,7 +23,15 @@ Now define the controller class and export it so Mojito can use it. You also nee
 export default class NavigationController extends Mojito.Controller {
 }
 ```
-This is the most simple Controller you can write. To make Mojito now your newly written controller we have to register it. To do that open your mojitoSetup.js file and append the following code:
+This is the most simple Controller you can write. Your Controller should now look like this:
+```JavaScript
+import Mojito from '../../../bower_components/mojito/lib/main';
+
+export default class NavigationController extends Mojito.Controller {
+}
+```
+#### Register your controller
+To make Mojito now your newly written controller we have to register it. To do that open your mojitoSetup.js file and append the following code:
 ```JavaScript
 import NavigationController from './controllers/NavigationController';
 Mojito.registerController('NavigationController', NavigationController);
