@@ -73,3 +73,8 @@ export default class NavigationController extends Mojito.Controller {
 }
 ```
 #### $
+
+***
+
+[&rarr; Next: Controller inheritance](https://github.com/thomaspink/mojito.js/wiki/Controller-inheritance)  
+[&larr; Previous: Create a Controller](https://github.com/thomaspink/mojito.js/wiki/Create-a-Controller)
