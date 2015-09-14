@@ -12,13 +12,13 @@ The contructor is a function which gets called immediately after the controller 
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
   constructor(...args) {
-    super(...args);
+    super(args);
     // some other code
   }
 }
 ```
 You should use the constructor function to do some initializing stuff, create/set variables, ...
-Don't forget to call `super(...args)` with its args to make sure the inheritance will work fine!
+Don't forget to call `super(args)` with its args to make sure the inheritance will work fine!
 
 #### Variables
 In classes you don't have to declare variables, just set it. You can set it like `this.foo = 1` but we recommend you to use the build in Getter & Setter functions so you can benefit from a lot of features like Observers, Computed Properties, Class Bindings and bullet proof get&set.
@@ -33,7 +33,7 @@ With `const` you define constants which never change in its lifecycle, `let` is 
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
   constructor(...args) {
-    super(...args);
+    super(args);
 
     const hello = 'hello';
     let name = 'julian';
@@ -54,7 +54,7 @@ To create methods just add `myMethod() {}` to your controller. You can call ever
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
   constructor(...args) {
-    super(...args);
+    super(args);
 
     this.set('foo', 1);
     this.set('bar', 2);
