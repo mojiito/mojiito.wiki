@@ -5,6 +5,7 @@
   * [Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics)
   * [Controller inheritance](https://github.com/thomaspink/mojito.js/wiki/Controller-inheritance)
 * **[Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter)**
+* **[Actions](https://github.com/thomaspink/mojito.js/wiki/Actions)**
 * **[Observer](https://github.com/thomaspink/mojito.js/wiki/Observer)**
 * **[Computed Properties](https://github.com/thomaspink/mojito.js/wiki/Computed-properties)**
 * **[Class Bindings](https://github.com/thomaspink/mojito.js/wiki/Class-Bindings)**
