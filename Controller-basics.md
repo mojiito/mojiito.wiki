@@ -48,6 +48,17 @@ export default class NavigationController extends Mojito.Controller {
 }
 ```
 #### Parameters
+In Mojito you also have the feature of applying/sending parameters (even complex) to your controller. You just have to set the `data-mojito-params` (or `data-params` if you are using shorthand syntax), with the parameter values separated by a comma, on your HTML Element where you have defined it:
+```HTML
+<nav data-mojito-controller="NavigationController" data-mojito-params="1,hello,true,[1,2],{a:true,c:[1,2]}">
+  <ul>
+    <li><a href="#">Link1</a></li>
+    <li><a href="#">Link2</a></li>
+    <li><a href="#">Link3</a></li>
+    <li><a href="#">Link4</a></li>
+  </ul>
+</nav>
+```
 
 #### Methods
 To create methods just add `myMethod() {}` to your controller. You can call every method (except the constructor) by typing `this.myMethod()` like in basic JavaScript. Just add parameters to your methods if you want so. See the example below: 
