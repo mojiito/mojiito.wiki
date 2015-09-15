@@ -50,7 +50,7 @@ export default class NavigationController extends Mojito.Controller {
 #### Parameters
 In Mojito you also have the feature of applying/sending parameters (even complex) to your controller. You just have to set the `data-mojito-params` (or `data-params` if you are using shorthand syntax), with the parameter values separated by a comma, on your HTML Element where you have defined it:
 ```HTML
-<nav data-mojito-controller="NavigationController" data-mojito-params="1,hello,true,[1,2],{a:true,c:[1,2]}">
+<nav data-mojito-controller="NavigationController" data-mojito-params="1,hello,true,[1,2],{a:true,b:test,c:[1,2]}">
   <ul>
     <li><a href="#">Link1</a></li>
     <li><a href="#">Link2</a></li>
@@ -58,6 +58,21 @@ In Mojito you also have the feature of applying/sending parameters (even complex
     <li><a href="#">Link4</a></li>
   </ul>
 </nav>
+```
+the parameters will then be parsed an applied to your constructor method so you can access them. Mojito will detect if a value is a number, string, boolean, array, or object and will parse it to this datatype (Mojito even parse complex objects).
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  constructor(myNumber, myString, myBoolean, myArray, myObject, ...args) {
+    super(args);
+
+    this.set('myNumber', myNumber); // 1
+    this.set('myString', myString); // "hello"
+    this.set('myBoolean', myBoolean); // true
+    this.set('myArray', myArray); // [1,2]
+    this.set('myObject', myObject); // {a:true, b: "test", c: [1,2]}
+
+  }
+}
 ```
 
 #### Methods
