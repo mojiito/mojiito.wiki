@@ -21,3 +21,8 @@ export default class SubNavigationController extends NavigationController {
   }
 }
 ```
+
+***
+
+[&rarr; Next: Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter)  
+[&larr; Previous: Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics)
