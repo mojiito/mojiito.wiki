@@ -99,7 +99,18 @@ export default class NavigationController extends Mojito.Controller {
 }
 ```
 #### $
+In your controller methods you have a function/object callen `$` available. If you don't have jQuery installed, `this.$` will give you the HTML Element where the controller is applied to. Otherwise, if jQuery is installed, `this.$(youSelector)` is a function. If you leave mySelector empty like `this.$()` you will also get the HTML Element but as a jQuery object. Is mySelector set like `this.$('ul')` you Mojito will perform a `jQuery.find` call on the controller's HTML Element with this selector applied.
 
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  constructor(...args) {
+    super(args);
+
+    this.$(); // <nav data-mojito-controller="NavigationController">...</nav>
+    this.$('ul') // <ul><li>...</ul>
+  }
+}
+```
 ***
 
 [&rarr; Next: Controller inheritance](https://github.com/thomaspink/mojito.js/wiki/Controller-inheritance)  
