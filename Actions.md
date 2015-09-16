@@ -27,3 +27,4 @@ By adding a `data-mojito-event` (or `data-event` if you use shorthand syntax) at
 <form data-mojito-action="FormController.sendMessage" data-mojito-event="submit">...</form>
 ```
 #### Params
+It is also possible to apply parameters to your action. Just add the `data-mojito-params` (or `data-params` if you use shorthand syntax) attribute the same way you did it in the [Parameters section in Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics#parameters)
