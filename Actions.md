@@ -28,3 +28,15 @@ By adding a `data-mojito-event` (or `data-event` if you use shorthand syntax) at
 ```
 #### Params
 It is also possible to apply parameters to your action. Just add the `data-mojito-params` (or `data-params` if you use shorthand syntax) attribute the same way you did it in the [Parameters section in Controller basics](https://github.com/thomaspink/mojito.js/wiki/Controller-basics#parameters)
+
+```HTML
+<button data-mojito-action="NavigationController.show" data-mojito-params="true">show Menu</button>
+```
+```JavaScript
+export default class NavigationController extends Mojito.Controller {
+  show(isOpen) {
+    // some logic like:
+    this.set('isOpen', !!isOpen);
+  }
+}
+```
