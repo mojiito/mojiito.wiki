@@ -59,3 +59,5 @@ console.log(Mojito.get(obj, 'b.c.d')); // 2
 Notice above: If you set nested variables, Mojito will create objects if they do not exist (like object 'b' and 'c')
 
 **Observers, Computed properties, Bindings**   
+Observers, Computed properties, Bindings are great features that ship with Mojito. They will be explained in the following chapters.
+To make sure they will work fine, Mojito needs to know when a variable changes (`set`) or is requested (`get`). If you are not using Getter and Setter, Mojito won't get notified and those features won't work!
