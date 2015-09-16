@@ -1,1 +1,1 @@
-**Work in progress**
+Mojito comes with `get` and `set` methods. Every class which inherits from Mojito's CoreObject (like Controllers) has this methods build in and you can use it like `this.get('myvar');` or `this.set('myvar', 1);`. You can also use Getter and Setter on your own Objects like `Mojito.get(obj, 'myvar');` or `Mojito.set(obj, 'myvar', 1);`.
