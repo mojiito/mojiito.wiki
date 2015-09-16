@@ -64,5 +64,5 @@ To make sure they will work fine, Mojito needs to know when a variable changes (
 
 ***
 
-[&rarr; Next: Actions inheritance](https://github.com/thomaspink/mojito.js/wiki/Actions)  
+[&rarr; Next: Actions](https://github.com/thomaspink/mojito.js/wiki/Actions)  
 [&larr; Previous: Controller inheritance](https://github.com/thomaspink/mojito.js/wiki/Controller-inheritance)
