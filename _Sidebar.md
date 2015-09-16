@@ -10,3 +10,4 @@
 * **[Computed Properties](https://github.com/thomaspink/mojito.js/wiki/Computed-properties)**
 * **[Class Bindings](https://github.com/thomaspink/mojito.js/wiki/Class-Bindings)**
 * **[Input Bindings](https://github.com/thomaspink/mojito.js/wiki/Input-Bindings)**
+* **[Content Bindings](https://github.com/thomaspink/mojito.js/wiki/Content-Bindings)**
