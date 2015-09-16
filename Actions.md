@@ -42,5 +42,5 @@ export default class NavigationController extends Mojito.Controller {
 ```
 ***
 
-[&rarr; Next: Observer inheritance](https://github.com/thomaspink/mojito.js/wiki/Observer)  
+[&rarr; Next: Observer](https://github.com/thomaspink/mojito.js/wiki/Observer)  
 [&larr; Previous: Getter & Setter](https://github.com/thomaspink/mojito.js/wiki/Getter-&-Setter)
