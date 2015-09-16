@@ -1,4 +1,4 @@
-#mojito
+#mojito documentation
 ![](https://raw.githubusercontent.com/thomaspink/mojito.js/gh-pages/mojito.png)   
 **Welcome to the Mojito wiki!**
 
