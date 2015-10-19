@@ -7,7 +7,7 @@ Actions are applied by adding a `data-mojito-action` (or `data-action` if you us
 <button data-mojito-action="NavigationController.show">show Menu</button>
 ```
 
-Your Controller now has to implement this show method
+Your Controller now has to implement this `show` method
 ```JavaScript
 export default class NavigationController extends Mojito.Controller {
   show() {
