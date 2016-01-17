@@ -11,3 +11,4 @@
 * **[Class Bindings](https://github.com/thomaspink/mojito.js/wiki/Class-Bindings)**
 * **[Input Bindings](https://github.com/thomaspink/mojito.js/wiki/Input-Bindings)**
 * **[Content Bindings](https://github.com/thomaspink/mojito.js/wiki/Content-Bindings)**
+* **[Roadmap to 1.0](https://github.com/thomaspink/mojito.js/wiki/Mojito-1.0-Roadmap)**
