@@ -21,6 +21,8 @@
 * WebWorker support
 * Template Engine for Components (e.g. HTMLBars, Handlebars, ...)
 * RxJS
+* jsdoc documentation
+* wiki/documentation
 
 
 ***
@@ -31,3 +33,4 @@
 * Tests
 * Generators & Blueprints
 * Release & Version logic
+* wiki/documentation
