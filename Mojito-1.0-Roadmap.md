@@ -20,6 +20,7 @@
 * Typescript
 * WebWorker support
 * Template Engine for Components (e.g. HTMLBars, Handlebars, ...)
+* RxJS
 
 
 ***
