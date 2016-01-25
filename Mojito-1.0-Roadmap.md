@@ -8,7 +8,7 @@
 
 ### Features
 * Actions
-* Observer
+* Observer/Observables
 * Computed Properties
 * Bindings …
   * … for Attributes
