@@ -9,6 +9,10 @@ Mojito is a JavaScript framework which brings the benefits of Controllers, Obser
 **This wiki is WORK IN PROGESS**   
 Many chapters are missing or not finished.
 ***
+#### Roadmap to 1.0
+***Right now we are working hard to build Version 1.0.***  
+More Information here: [Mojito 1.0 Roadmap](https://github.com/thomaspink/mojito.js/wiki/Mojito-1.0-Roadmap)
+***
 #### Overview
 * **[Home](https://github.com/thomaspink/mojito.js/wiki)**
 * **[Install & Setup](https://github.com/thomaspink/mojito.js/wiki/Install-&-Setup)**
