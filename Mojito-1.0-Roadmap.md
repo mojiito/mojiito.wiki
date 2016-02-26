@@ -33,7 +33,7 @@
 | action | | `[data-action="name"]` |
 | action event | | `[data-event="name"]` |
 | action parameter | | `[data-action-params="params"]` |
-
+| component | `<my-component>` | `<div data-component="my-component"></div>` |
 ***
 
 # mojito-cli
