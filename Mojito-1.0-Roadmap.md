@@ -28,9 +28,9 @@
 
 | type | template definition | wai definition |
 | -----|----------------|-----------|
-| application | | `[data-application="name"]` |
-| controller |  | `[data-controller="name"]` |
-| action | `(click)="fn(ctrlVar, #lclVar)"` | `[data-on-click="fn(ctrlVar, #lclVar)"]` |
+| application | `[application]="app"` | `data-application="name"` |
+| controller | `[controller]="name"` | `data-controller="name"` |
+| action | `(click)="fn(ctrlVar, #lclVar)"` | `data-on-click="fn(ctrlVar, #lclVar)"` |
 | component | `<my-component>` | `<div data-component="my-component"></div>` |
 ***
 
