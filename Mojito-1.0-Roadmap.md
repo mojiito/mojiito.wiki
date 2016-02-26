@@ -24,6 +24,15 @@
 * jsdoc documentation
 * wiki/documentation
 
+## Template engine
+
+| type | template definition | wai definition |
+| -----|----------------|-----------|
+| application | | `[data-application="name"]` |
+| controller | | `[data-controller="name"]` |
+| action | | `[data-action="name"]` |
+| action event | | `[data-event="name"]` |
+| action parameter | | `[data-action-params="params"]` |
 
 ***
 
