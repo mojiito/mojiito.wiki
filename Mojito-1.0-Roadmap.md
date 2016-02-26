@@ -30,7 +30,7 @@
 | -----|----------------|-----------|
 | application | | `[data-application="name"]` |
 | controller | | `[data-controller="name"]` |
-| action | | `[data-action="name"]` |
+| action | `(click)="fnName"` | `[data-onClick="fnName"]` |
 | action event | | `[data-event="name"]` |
 | action parameter | | `[data-action-params="params"]` |
 | component | `<my-component>` | `<div data-component="my-component"></div>` |
