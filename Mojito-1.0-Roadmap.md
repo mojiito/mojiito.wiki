@@ -25,13 +25,12 @@
 * wiki/documentation
 
 ## Template engine
-<input ... #myVar >
-{{controllerVar}}
+
 | type | template definition | wai definition |
 | -----|----------------|-----------|
 | application | | `[data-application="name"]` |
 | controller |  | `[data-controller="name"]` |
-| action | `(click)="fnName(controllerVar, localVar)"` | `[data-on-click="fnName(controllerVar, localVar)"]` |
+| action | `(click)="fnName(controllerVar, #localVar)"` | `[data-on-click="fnName(controllerVar, #localVar)"]` |
 | component | `<my-component>` | `<div data-component="my-component"></div>` |
 ***
 
