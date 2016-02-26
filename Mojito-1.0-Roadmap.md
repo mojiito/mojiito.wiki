@@ -32,6 +32,7 @@
 | controller | `[controller]="name"` | `data-controller="name"` |
 | action | `(click)="fn(ctrlVar, #lclVar)"` | `data-on-click="fn(ctrlVar, #lclVar)"` |
 | component | `<my-component>` | `<div data-component="my-component"></div>` |
+| class-binding | `class="btn [[isDisabled:disabled:enabled]] btn-primary"` | `data-bind-class="var:trueClass?:falseClass?"` |
 ***
 
 # mojito-cli
