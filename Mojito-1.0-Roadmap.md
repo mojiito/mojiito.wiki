@@ -28,11 +28,14 @@
 
 | type | template definition | wai definition |
 | -----|----------------|-----------|
-| application | `[application]="app"` | `data-application="name"` |
-| controller | `[controller]="name"` | `data-controller="name"` |
+| application | `[[application]]="app"` | `data-application="name"` |
+| controller | `[[controller]]="name"` | `data-controller="name"` |
 | action | `(click)="fn(ctrlVar, #lclVar)"` | `data-on-click="fn(ctrlVar, #lclVar)"` |
 | component | `<my-component>` | `<div data-component="my-component"></div>` |
-| class-binding | `class="btn [[isDisabled:disabled:enabled]] btn-primary"` | `data-bind-class="var:trueClass?:falseClass?"` |
+| class-binding | `class="btn [isDisabled:disabled:enabled] btn-primary"` | `data-bind-class="var:trueClass?:falseClass?"` |
+| binding attribute | `[disabled]="var"` | `data-bind-disabled="var"` |
+| binding input (one-way) | `<input [value]="var">` | `data-bind-value="var"` |
+| binding input(two-way) | `<input [(value)]="var">` | `data-bind-value="var"` |
 ***
 
 # mojito-cli
